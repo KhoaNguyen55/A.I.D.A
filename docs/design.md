@@ -14,7 +14,7 @@ Communication tools: Discord
 ## Major Features
 A lovely artificial intelligence thats help you in your daily life.
 
-- [ ] AI recieves input and outputs an appropriate responses
+- [ ] AI receives input and outputs an appropriate responses
     - [ ] Customizable AI behavior with a config file
 - [ ] Server with that communicate with client via websocket
     - [ ] A webpage to manage everything
@@ -49,7 +49,7 @@ A lovely artificial intelligence thats help you in your daily life.
     5) List of steps (success scenario):
         - a shell will run `keyword` command
         - `keyword` returns a response
-        - AI recieves `keyword` responses
+        - AI receives `keyword` responses
     6) Extensions/variations of the success scenario: 
         - run some internal app that doesn't necessarily connects to the outside world
     7) Exceptions: failure conditions and scenarios:
@@ -151,7 +151,7 @@ Dependencies:
 - Python -> Llama 2: use Transformer library to run Llama 2. Llama 2 take in text and output text.
 - Llama 2 -> Rust: Llama 2 run the rust compiled program as a commandline application. The AAER app take in text and output text.
 - Django -> Database: Django admin webpage will make calls to python functions that can update the database, Django calls python function with input depeneding on the data (change password need text as input) the output would be nothing if the operation succeded otherwise an exception is thrown.
-- Websocket -> Llama 2: The websocket server will send the user input into Llama 2 as it come in. websocket recieve text input from the client, and send it to Llama 2 via a python function, then it send the output of Llama 2 back to the client.
+- Websocket -> Llama 2: The websocket server will send the user input into Llama 2 as it come in. websocket receives text input from the client, and send it to Llama 2 via a python function, then it send the output of Llama 2 back to the client.
 
 ## Data
 The data being stored are user related data, using for logging, and their admin permission, etc...
@@ -247,7 +247,7 @@ Compiled language use for creating commandline programs for the AI to use for co
 Reqwest: Make APIs calls
 - receive url to make REST calls to
 - allow user to build header using builder pattern
-- recieve response of a website as text so the user can do their own operation on it
+- receive response of a website as text so the user can do their own operation on it
 - abstract away crafting http calls by hand, headers, handshaking, etc...
 
 ### Python:
@@ -262,7 +262,7 @@ Websocket: Create a websocket server/client for communicating via text
 Django: Create front-end of the admin website
 - handle GET request
 - serve html pages to the connecting browser
-- recieve events coming from the browser (REST)
+- receive events coming from the browser (REST)
 - abstract away having to write html, server backend codes
 
 Sqlite3: Interface with database for storing user data
@@ -270,7 +270,7 @@ Sqlite3: Interface with database for storing user data
 - abstract away sql query
 
 Transformer: Easy inferencing LLMs 
-- recieve name of LLM to run, download it if there is no local copy
+- receive name of LLM to run, download it if there is no local copy
 - run the LLM with its corresponding ML algorithm
 - abstract away implementation of ML algorithm (RNN, Transformer, etc...)
 
